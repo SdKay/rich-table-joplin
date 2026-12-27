@@ -1,0 +1,11 @@
+{
+  "manifest_version": 1,
+  "id": "local.rich-table-embed",
+  "app_min_version": "3.0",
+  "version": "0.1.0",
+  "name": "Rich Table (preview)",
+  "description": "Draws rich-table blocks in the note viewer.",
+  "platforms": [
+    "desktop"
+  ]
+}
